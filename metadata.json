@@ -1,0 +1,5 @@
+{
+  "name": "Content Repurposing Agent",
+  "description": "An AI-powered tool that transforms your original content into engaging posts for various platforms like Twitter, LinkedIn, and more, using the Gemini Pro model.",
+  "requestFramePermissions": []
+}
